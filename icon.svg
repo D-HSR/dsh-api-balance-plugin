@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="API balance badge">
+  <rect x="6" y="14" width="52" height="34" rx="7" fill="none" stroke="#2f6f5e" stroke-width="4"/>
+  <path d="M14 51h36" fill="none" stroke="#2f6f5e" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="32" cy="31" r="9" fill="none" stroke="#d98b2b" stroke-width="4"/>
+  <path d="M32 26v10M29.5 29.5h4M29.5 32.5h4" fill="none" stroke="#d98b2b" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,16 @@
+# API 余额徽标：会话头部右侧显示账号余额（含宿主侧自动刷新）
+# 单包设计：本包既是 bundle（提供本行），也是插件包（行 name 指向自身），
+# 因此一次安装即可，无需额外把插件包声明为 profile 依赖。
+- insert:
+    - id: api-balance
+      name: '@dsh-profile/api-balance'
+      config:
+        source: auto
+        credentialRef: DEEPSEEK_API_KEY
+        endpoint: https://api.deepseek.com/user/balance
+        route: /api/api-balance
+        timeoutMs: 10000
+        cacheMs: 10000
+        autoRefreshMs: 60000
+        maxAutoRefreshMs: 180000
+        locale: zh_CN

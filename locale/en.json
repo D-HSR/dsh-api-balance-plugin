@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "API balance badge",
+    "description": "Shows the signed-in DeepSeek account balance in the session header, next to the other session utilities. Click the badge to open a panel with the recharge and bonus balances, the last update time, and the automatic refresh interval. The host reads the balance through the account service every 60 seconds and caches it for 10 seconds, so the number stays current without a manual refresh; opening the panel, returning to the tab, or focusing the window requests a fresh value immediately. With source: auto it falls back to an API key when the account route is unavailable. Requires a signed-in account; it adds a read-only GET /api/api-balance route and makes one balance request per autoRefreshMs while the plugin is enabled. Turning the plugin off removes the badge and the route."
+  }
+}
