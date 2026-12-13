@@ -25,7 +25,7 @@ api-balance/
 **推荐方式 —— 命令行 `file:` 安装**（已在 DSH 0.2.2 / 0.3.0 实测）：**
 
 ```powershell
-git clone https://github.com/D-HSR/dsh-api-balance.git
+git clone https://github.com/D-HSR/dsh-api-balance-plugin.git
 dsh plugin --profile <你的profile> add "file:$PWD/dsh-api-balance"
 ```n
 也可以直接用本机已有目录：
