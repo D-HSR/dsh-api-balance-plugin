@@ -36,6 +36,13 @@ library/
 > **Use the `file:` form.** The badge is a self-referencing bundle, and DSH 0.3.0 resolves a bundle row's module from the bundle's own package directory. That lookup only finds the package when it is installed as a **real directory** under the profile's `node_modules`, which `file:` produces. A `link:` install resolves through the symlink's real path and fails with `Cannot find package '@dsh-profile/api-balance'`.
 
 ```powershell
+git clone https://github.com/D-HSR/dsh-api-balance.git
+dsh plugin --profile <your-profile> add "file:$PWD/dsh-api-balance"
+```
+
+Or, if you already have the directory locally:
+
+```powershell
 dsh plugin --profile <your-profile> add "file:<absolute path to this directory>"
 ```
 
