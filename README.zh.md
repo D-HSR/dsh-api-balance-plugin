@@ -22,7 +22,7 @@ api-balance/
 
 ## 安装（重要：请用 `file:` 方式）
 
-**推荐方式 —— 命令行 `file:` 安装**（已在 DSH 0.2.2 / 0.3.0 实测）：**
+**推荐方式 —— 命令行 `file:` 安装**（已在 DSH 0.2.2-rc.5 / 0.3.0-rc.1 / 0.3.0-rc.2 实测）：**
 
 ```powershell
 git clone https://github.com/D-HSR/dsh-api-balance-plugin.git
@@ -62,7 +62,7 @@ ModuleNotFoundError: Cannot find package '@dsh-profile/api-balance'
 
 ## 依赖与前提
 
-- DSH **0.2.x**（在 0.2.2-rc.5 上验证）。
+- DSH **0.2.x / 0.3.x**（已在 0.2.2-rc.5、0.3.0-rc.1、0.3.0-rc.2 上验证）。
 - **已登录 DeepSeek 账号**：默认走账号服务 `ctx.deepseekAccount.getBalance()`，
   读取 `/api/v0/users/get_user_summary` 的 `normal_wallets`（充值）与 `bonus_wallets`（赠金）。
 - 可选：若配置 `credentialRef` 指向一个可用的 API key，且账号通道不可用，`source: auto` 会回退到

@@ -28,7 +28,7 @@ library/
 
 ## Requirements
 
-- DSH **0.2.x or 0.3.x** (verified on 0.2.2-rc.5 and 0.3.0-rc.1).
+- DSH **0.2.x or 0.3.x** (verified on 0.2.2-rc.5, 0.3.0-rc.1 and 0.3.0-rc.2).
 - A signed-in DeepSeek account. Optionally a `DEEPSEEK_API_KEY` credential for the fallback path.
 
 ## Install
